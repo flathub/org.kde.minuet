@@ -26,8 +26,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/FluidSynth/fluidsynth/archive/refs/tags/v2.5.4.tar.gz",
-                    "sha256": "72f5720328fe44e2e5c67813885f0a6b4b004d048bd2eeeb0c0064074ebff530",
+                    "url": "https://github.com/FluidSynth/fluidsynth/archive/refs/tags/v2.6.3.tar.gz",
+                    "sha256": "c51ebe04c8a445f4a7dd5a86e09a27b5c5af547756574edc52fc61c88ebe8427",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10437,
@@ -62,8 +62,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.04.2/src/minuet-26.04.2.tar.xz",
-                    "sha256": "d870e4a36d748d603268d6aab90f2e0005beb743b8d3cfd7a93ccd65e2682dee",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/minuet-26.12.0.tar.xz",
+                    "sha256": "28e8ddfdaba086e96f51b697ccabbc2b8123afe66c2fc9f795534cc14089df2e",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
