@@ -79,6 +79,11 @@
             "config-opts": [
                 "-DBUILD_WITH_QT6=ON"
             ],
+            "post-install": [
+                "mkdir -p /app/share/icons/hicolor/scalable/apps",
+                "mv /app/share/icons/hicolor/128x128/apps/minuet.svg -t /app/share/icons/hicolor/scalable/apps/",
+                "find /app/share/icons/hicolor -type f -not -path \"*scalable*\" -not -path \"*actions*\" -name \"*.svg\" -delete"
+            ],
             "sources": [
                 {
                     "type": "archive",
