@@ -1,7 +1,7 @@
 {
     "id": "org.kde.minuet",
     "runtime": "org.kde.Platform",
-    "runtime-version": "6.10",
+    "runtime-version": "6.11",
     "sdk": "org.kde.Sdk",
     "command": "minuet",
     "rename-icon": "minuet",
@@ -26,8 +26,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/FluidSynth/fluidsynth/archive/refs/tags/v2.5.4.tar.gz",
-                    "sha256": "72f5720328fe44e2e5c67813885f0a6b4b004d048bd2eeeb0c0064074ebff530",
+                    "url": "https://github.com/FluidSynth/fluidsynth/archive/refs/tags/v2.6.4.tar.gz",
+                    "sha256": "ee31ce876b17ab2d0e65f8f53269e99994e9b0621bf870dfdd1d2da750a10f9f",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10437,
@@ -54,6 +54,26 @@
             ]
         },
         {
+            "name": "aubio",
+            "buildsystem": "simple",
+            "build-commands": [
+                "python3 waf configure --prefix=/app --libdir=/app/lib --disable-docs --disable-tests --disable-examples --disable-jack --disable-sndfile --disable-avcodec --disable-samplerate",
+                "python3 waf build",
+                "python3 waf install"
+            ],
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://files.pythonhosted.org/packages/source/a/aubio/aubio-0.4.9.tar.gz",
+                    "sha256": "df1244f6c4cf5bea382c8c2d35aa43bc31f4cf631fe325ae3992c219546a4202"
+                },
+                {
+                    "type": "patch",
+                    "path": "aubio-python313.patch"
+                }
+            ]
+        },
+        {
             "name": "minuet",
             "buildsystem": "cmake-ninja",
             "config-opts": [
@@ -62,8 +82,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.04.2/src/minuet-26.04.2.tar.xz",
-                    "sha256": "d870e4a36d748d603268d6aab90f2e0005beb743b8d3cfd7a93ccd65e2682dee",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/minuet-26.12.0.tar.xz",
+                    "sha256": "28e8ddfdaba086e96f51b697ccabbc2b8123afe66c2fc9f795534cc14089df2e",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
@@ -71,10 +91,6 @@
                         "stable-only": true,
                         "url-template": "https://download.kde.org/stable/release-service/$version/src/minuet-$version.tar.xz"
                     }
-                },
-                {
-                    "type": "patch",
-                    "path": "mr-37.patch"
                 }
             ]
         }
